@@ -1,0 +1,6 @@
+# 파이썬 캐시
+__pycache__/
+.pytest_cache/
+# API 키 등 비밀 정보는 절대 올리지 않는다
+.streamlit/secrets.toml
+.env
